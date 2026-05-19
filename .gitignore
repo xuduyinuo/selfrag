@@ -1,0 +1,10 @@
+
+# custom
+*.log
+*.tmp
+checkpoints/
+test/
+datasets/
+
+*/__pycache__/
+*.pyc
